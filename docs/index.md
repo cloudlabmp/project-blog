@@ -5,7 +5,7 @@ hide:
 
 # Matthew Pollock
 
-Azure Cloud & Security Architect writing about practical experiences with governed AI operations, enterprise Microsoft estates, and homelab experiments.
+Azure Identity & Security Architect writing about practical experiences with governed AI operations, enterprise Microsoft estates, and homelab experiments.
 
 ## What you'll find here
 
