@@ -1,5 +1,6 @@
 ---
-title: "Claude Code Built Me a Photo-Culling App After the Licence Said No"
+title: "Claude Code Built Me a Photo-Culling App"
+slug: claude-code-built-me-a-photo-culling-app-after-the-licence-said-no
 description: "Claude Code built me a photo-culling app over a few evenings without my writing a line. The licence blocked the shortcut I'd planned, and the bugs that mattered only turned up in my own folders."
 draft: false
 date:
